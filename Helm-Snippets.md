@@ -23,4 +23,10 @@ Template in Helm -
 
 Value has to called using template -  
  {{- template "mychart.systemlables" }}
+
+Template can be read from tpl file
+
+We can indents for content taken from a template tpl file. In the main file, include piping with indent as below
+
+ {{ include "mychart.version" . | indent 4 }}
  
