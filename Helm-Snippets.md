@@ -30,3 +30,8 @@ We can indents for content taken from a template tpl file. In the main file, inc
 
  {{ include "mychart.version" . | indent 4 }}
  
+Github as Helm Repo
+
+Create a repo with index.yaml
+helm repo index .
+git add and push
